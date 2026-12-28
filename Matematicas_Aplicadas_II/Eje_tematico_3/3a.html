@@ -547,26 +547,31 @@ x^2 + y^2 - 2z^2 = 0
 <p>Como se puede observar en geogebra, para ver el comportamiento de esta superficie se fija una variable y se trazan las curvas de intersección de las superficies con diferentes planos coordenados.</p>
 <section id="ejemplo-calculo-trazas">
 <h3>Ejemplo cálculo trazas<a class="headerlink" href="#ejemplo-calculo-trazas" title="Link to this heading">#</a></h3>
-<p>Las trazas de una cuadrica se calcular al realizar el corte de la cuadrica con cada uno de los ejes coordenados.</p>
-<p>si se hace <span class="math notranslate nohighlight">\(y=0\)</span>, obtenemos la ecuación:</p>
+<p>Las trazas de una cuádrica se calculan al cortar la superficie con cada uno de los planos coordenados.</p>
+<p>Si se hace <span class="math notranslate nohighlight">\(y=0\)</span>, se obtiene la ecuación:</p>
 <div class="math notranslate nohighlight">
 \[
 x^2 - 2z^2 = 0
 \]</div>
-<p>Esta ecuación describe dos rectas en el plano  <span class="math notranslate nohighlight">\(xz\)</span>, con centro en el origen y ejes en las direcciones <span class="math notranslate nohighlight">\(x\)</span> y <span class="math notranslate nohighlight">\(z\)</span>.</p>
-<p>Si se hace lo mismo para <span class="math notranslate nohighlight">\(x=0\)</span>, se obtiene la ecuación:dented block</p>
+<p>Esta ecuación describe dos rectas en el plano <span class="math notranslate nohighlight">\(xz\)</span> que pasan por el origen: <span class="math notranslate nohighlight">\(x=\sqrt{2}\,z\)</span> y <span class="math notranslate nohighlight">\(x=-\sqrt{2}\,z\)</span>.</p>
+<p>Si se hace lo mismo para <span class="math notranslate nohighlight">\(x=0\)</span>, se obtiene la ecuación:</p>
 <div class="math notranslate nohighlight">
 \[
-y^2 - 2z^2 = 1
+y^2 - 2z^2 = 0
 \]</div>
-<p>Esta ecuación también describe una hipérbola en el plano <span class="math notranslate nohighlight">\(yz\)</span>, con centro en el origen y ejes en las direcciones <span class="math notranslate nohighlight">\(y\)</span> y <span class="math notranslate nohighlight">\(z\)</span>. Finalmente, si fijamos <span class="math notranslate nohighlight">\(z=0\)</span>, obtenemos la ecuación:</p>
+<p>Esta ecuación también describe dos rectas que pasan por el origen, ahora en el plano <span class="math notranslate nohighlight">\(yz\)</span>: <span class="math notranslate nohighlight">\(y=\sqrt{2}\,z\)</span> y <span class="math notranslate nohighlight">\(y=-\sqrt{2}\,z\)</span>. Finalmente, si fijamos <span class="math notranslate nohighlight">\(z=0\)</span>, obtenemos la ecuación:</p>
 <div class="math notranslate nohighlight">
 \[
-x^2 + y^2 = 1
+x^2 + y^2 = 0
 \]</div>
-<p>Esta ecuación describe un círculo en el plano <span class="math notranslate nohighlight">\(xy\)</span>, con centro en el origen y radio 1.</p>
-<p>Podemos combinar estas curvas de intersección para construir una imagen de la superficie cuádrica completa. En este caso, la superficie es una hipérbola de dos hojas, simétrica con respecto al plano <span class="math notranslate nohighlight">\(xy\)</span>, y con sus hojas extendiéndose hacia arriba y hacia abajo en la dirección <span class="math notranslate nohighlight">\(z\)</span>. La superficie también contiene el círculo en el plano <span class="math notranslate nohighlight">\(xy\)</span> que se mencionó anteriormente.</p>
-<p>Espero que este ejemplo haya sido más claro y haya ayudado a comprender mejor las superficies cuádricas.</p>
+<p>El único punto que la cumple es el origen, que es el vértice de la superficie. Para ver su forma conviene cortar a otra altura. Si fijamos <span class="math notranslate nohighlight">\(z=c\)</span>, con <span class="math notranslate nohighlight">\(c\neq 0\)</span>, obtenemos</p>
+<div class="math notranslate nohighlight">
+\[
+x^2 + y^2 = 2c^2,
+\]</div>
+<p>que es un círculo de radio <span class="math notranslate nohighlight">\(\sqrt{2}\,|c|\)</span>. El radio crece en proporción a la altura.</p>
+<p>Podemos combinar estas curvas de intersección para construir una imagen de la superficie completa. En este caso, la superficie es un <strong>cono</strong> circular con vértice en el origen, simétrico con respecto al plano <span class="math notranslate nohighlight">\(xy\)</span>, que se extiende hacia arriba y hacia abajo en la dirección <span class="math notranslate nohighlight">\(z\)</span>.</p>
+<p><strong>Observación.</strong> Si el lado derecho fuera 1 en lugar de 0, es decir, <span class="math notranslate nohighlight">\(x^2+y^2-2z^2=1\)</span>, la traza en <span class="math notranslate nohighlight">\(z=0\)</span> sería el círculo <span class="math notranslate nohighlight">\(x^2+y^2=1\)</span> y las trazas verticales serían hipérbolas. Esa superficie es un hiperboloide de una hoja, no un cono.</p>
 </section>
 </section>
 </section>
